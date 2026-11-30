@@ -7,7 +7,8 @@
 //      The site is hosted on S3 + CloudFront, which only serves files that
 //      exist, so every client-side route needs its own HTML file.
 //      Optional `image: { src, alt }` sets the page's share image (1200×630);
-//      the images in public/images/og are made by scripts/og/render-og.mjs.
+//      the images in public/images/og are rendered outside this repo, by the
+//      private brand generator (branding/generator/render.mjs --site).
 //   2. src/App.jsx / SiteLayout: at runtime, to set <title> and the meta
 //      description when navigating between pages.
 //
