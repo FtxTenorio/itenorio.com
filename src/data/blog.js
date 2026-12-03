@@ -58,9 +58,15 @@ export const parseBlogFeed = (xml) => {
   });
 };
 
+// The feed is served without Cache-Control, so browsers would keep it for
+// days (heuristic: ~10% of its age). The URL changes every hour instead, so
+// the home page shows a new post at most an hour after it is published.
+const FEED_MAX_AGE_MS = 60 * 60 * 1000;
+
 /** The `limit` newest posts. Throws when the feed can't be read. */
 export const fetchLatestPosts = async (limit = 3, { signal } = {}) => {
-  const response = await fetch(BLOG_RSS_URL, { signal });
+  const hour = Math.floor(Date.now() / FEED_MAX_AGE_MS);
+  const response = await fetch(`${BLOG_RSS_URL}?h=${hour}`, { signal });
   if (!response.ok) throw new Error(`Blog feed: HTTP ${response.status}`);
   const posts = parseBlogFeed(await response.text());
   return posts.sort((a, b) => b.date - a.date).slice(0, limit);
