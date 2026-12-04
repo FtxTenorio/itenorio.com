@@ -21,17 +21,17 @@ export const extensions = [
     // rating / ratingCount / users / size / updated are copied by hand from
     // the Chrome Web Store listing; update them when the listing changes.
     // `users` is the real count; pages show it rounded down (formatUsers).
-    rating: 4.0,
-    ratingCount: 3,
-    users: 50,
+    rating: 4.2,
+    ratingCount: 5,
+    users: 87,
     status: "Published",
     storeUrl: "https://link.itenorio.com/CRUNCHY_NAVIGATOR",
     privacyUrl: "/extensions/crunchy-navigator/privacy-policy/",
     websiteUrl: "https://itenorio.com/extensions/crunchy-navigator",
     category: "Entertainment",
-    version: "2.3.2",
-    updated: "Nov 17, 2026",
-    size: "426 KiB",
+    version: "2.9.0",
+    updated: "Nov 27, 2026",
+    size: "474 KiB",
     language: "4 languages",
     overview:
       "Crunchyroll Navigator replaces the Crunchyroll Simulcasts grid with the filters the site doesn't have. Filter the season by dub language, rating, age rating, length, genres and content warnings, search titles as you type, and open any show in a details window with its full episode list and the audio languages of each episode, without leaving the page. Filters can be configured, toggled and reset in one click. It runs entirely in your browser, needs no account of ours and collects no personal data.",
