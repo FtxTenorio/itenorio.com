@@ -23,7 +23,7 @@ export const extensions = [
     // `users` is the real count; pages show it rounded down (formatUsers).
     rating: 4.2,
     ratingCount: 5,
-    users: 87,
+    users: 90,
     status: "Published",
     storeUrl: "https://link.itenorio.com/CRUNCHY_NAVIGATOR",
     privacyUrl: "/extensions/crunchy-navigator/privacy-policy/",
